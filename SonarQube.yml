@@ -1,0 +1,6 @@
+---
+- hosts: sonarqube_servers
+  become: true
+  roles:
+    - sonarqube-setup
+    
